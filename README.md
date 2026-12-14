@@ -1,56 +1,41 @@
-# Hi there, I'm Fernanda Elimelek! 👋
+# Hi, I'm Fernanda Elimelek 👋
 
-![Banner Image](your_banner_image_url_here)
+Software developer from São Paulo, Brazil, with a B.Sc. in Information Systems from the University of São Paulo (USP). I'm interested in the human and technical sides of algorithms: how recommendation systems can support people's autonomy, well-being and genuine connection.
 
-## About Me 🚀
+- 💼 Software developer and product manager at **SASI**, a govtech startup in the Brazilian Amazon, where I built **Whazzi**, which connects SASI's apps to WhatsApp
+- 🔎 Risk analyst at the **Jewish Federation of the State of São Paulo (FISESP)**, analyzing reports of online hate
+- 🏢 Previously: front-end developer at **IBM** (2021–2025), on a large-scale IoT system
+- 🌍 Portuguese, English, Spanish and Hebrew
 
-I'm an **Application Developer Junior** with experience in **Front-end**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+## Portfolio
 
-- 🌱 Currently learning: **Next.js and Nest.js**
-- 🔭 Working on: **IoT Project in IBM Consulting**
-- 🌍 Languages: **C++, Java, HTMl, CSS and Javascript. Portuguese, English, Spanish and Hebrew**
-- 📫 How to reach me: **fefeelimelek@gmail.com**
-- ⚡ Fun fact: **I love social activism, photography and dancing**
+👉 **[feelimelek.github.io/site-fernanda-elimelek](https://feelimelek.github.io/site-fernanda-elimelek/)**
 
-## My Skills 🧠
+## Selected projects
 
-Advanced Level Skills
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+- **[GetBy → Simboh](https://github.com/feelimelek/get-by)**: mood-based recommendations crowdsourced from a community. My undergraduate capstone at USP (React Native, Django, PostgreSQL, Docker). Early prototype.
+- **Schizophrenia, evolution and neurodevelopment**: high-school research in genetics and bioinformatics. 3rd place at MOSTRATEC 2017 and FEBRACE 2018 finalist.
+- **Nota Fácil**: an AI assistant that fills in service invoices on Brazil's national portal and stops for human approval before issuing. Early beta.
+- **[My first website](https://github.com/feelimelek/fe)**: a personal site in PHP with Bootstrap and a MySQL-backed blog (2021).
 
-Intermediate Level
-![Java](https://img.shields.io/badge/OpenJDK-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+## Skills
 
-Basic Level
-![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-FFFFFF?style=for-the-badge&logo=opengl)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_Cloud_Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
-## Featured Projects 💻 -- to be included
+## Get in touch
 
-### [Project 1 Title](project_1_link)
-
-![Project 1 Screenshot](project_1_screenshot_url)
-
-**[Project 1 Title]** is a **[brief project description]** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
-
-### [Project 2 Title](project_2_link)
-
-![Project 2 Screenshot](project_2_screenshot_url)
-
-**[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
-
-## Get in Touch 📬
-
-- **[Personal Website / Blog]**(your_website_or_blog_link) -- to be included
-- **[LinkedIn](https://www.linkedin.com/in/fernanda-elimelek-8b14601b2/)**
-
-
+- [LinkedIn](https://www.linkedin.com/in/fernanda-elimelek-8b14601b2/)
+- fefeelimelek@gmail.com
