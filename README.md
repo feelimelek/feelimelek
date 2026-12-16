@@ -9,7 +9,7 @@ Software developer from São Paulo, Brazil, with a B.Sc. in Information Systems 
 
 ## Portfolio
 
-👉 **[Portfolio](https://feelimelek.github.io/site-fernanda-elimelek/portfolio/)** · [Personal website](https://feelimelek.github.io/site-fernanda-elimelek/)
+👉 **[Portfolio](https://feelimelek.github.io/site/portfolio/)** · [Personal website](https://feelimelek.github.io/site/)
 
 ## Selected projects
 
