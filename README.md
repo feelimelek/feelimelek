@@ -5,7 +5,7 @@ Software developer from São Paulo, Brazil, with a B.Sc. in Information Systems 
 - 💼 Software developer and product manager at **SASI**, a govtech startup in the Brazilian Amazon, where I built **Whazzi**, which connects SASI's apps to WhatsApp
 - 🔎 Data and risk analyst at the **Jewish Federation of the State of São Paulo (FISESP)**
 - 🏢 Previously: front-end developer at **IBM** (2021–2025), on a large-scale IoT system
-- 🌍 Portuguese, English, Spanish and Hebrew
+- 🌍 Portuguese (native), English (advanced, [Duolingo English Test 135](https://certs.duolingo.com/taodemvcp7y4y96x)), Hebrew (advanced), Spanish (intermediate)
 
 ## Portfolio
 
