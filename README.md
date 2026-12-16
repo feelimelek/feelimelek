@@ -3,7 +3,7 @@
 Software developer from São Paulo, Brazil, with a B.Sc. in Information Systems from the University of São Paulo (USP). I'm interested in the human and technical sides of algorithms: how recommendation systems can support people's autonomy, well-being and genuine connection.
 
 - 💼 Software developer and product manager at **SASI**, a govtech startup in the Brazilian Amazon, where I built **Whazzi**, which connects SASI's apps to WhatsApp
-- 🔎 Risk analyst at the **Jewish Federation of the State of São Paulo (FISESP)**, analyzing reports of online hate
+- 🔎 Risk and data analyst at the **Jewish Federation of the State of São Paulo (FISESP)**
 - 🏢 Previously: front-end developer at **IBM** (2021–2025), on a large-scale IoT system
 - 🌍 Portuguese, English, Spanish and Hebrew
 
