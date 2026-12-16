@@ -13,7 +13,7 @@ Software developer from São Paulo, Brazil, with a B.Sc. in Information Systems 
 
 ## Selected projects
 
-- **[GetBy → Simboh](https://github.com/feelimelek/get-by)**: mood-based recommendations crowdsourced from a community. My undergraduate capstone at USP (React Native, Django, PostgreSQL, Docker). Early prototype.
+- **[GetBy → Simboh](https://feelimelek.github.io/site/portfolio/#getby)**: mood-based recommendations crowdsourced from a community. My undergraduate capstone at USP (React Native, Django, PostgreSQL, Docker). Early prototype.
 - **Nota Fácil**: an AI assistant that fills in service invoices on Brazil's national portal and stops for human approval before issuing. Early beta.
 - **[My first website](https://github.com/feelimelek/fe)**: a personal site in PHP with Bootstrap and a MySQL-backed blog (2021).
 
