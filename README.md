@@ -3,7 +3,7 @@
 Software developer from São Paulo, Brazil, with a B.Sc. in Information Systems from the University of São Paulo (USP). I'm interested in the human and technical sides of algorithms: how recommendation systems can support people's autonomy, well-being and genuine connection.
 
 - 💼 Software developer and product manager at **SASI**, a govtech startup in the Brazilian Amazon, where I built **Whazzi**, which connects SASI's apps to WhatsApp
-- 🔎 Risk and data analyst at the **Jewish Federation of the State of São Paulo (FISESP)**
+- 🔎 Data and risk analyst at the **Jewish Federation of the State of São Paulo (FISESP)**
 - 🏢 Previously: front-end developer at **IBM** (2021–2025), on a large-scale IoT system
 - 🌍 Portuguese, English, Spanish and Hebrew
 
@@ -14,7 +14,6 @@ Software developer from São Paulo, Brazil, with a B.Sc. in Information Systems 
 ## Selected projects
 
 - **[GetBy → Simboh](https://github.com/feelimelek/get-by)**: mood-based recommendations crowdsourced from a community. My undergraduate capstone at USP (React Native, Django, PostgreSQL, Docker). Early prototype.
-- **Schizophrenia, evolution and neurodevelopment**: high-school research in genetics and bioinformatics. 3rd place at MOSTRATEC 2017 and FEBRACE 2018 finalist.
 - **Nota Fácil**: an AI assistant that fills in service invoices on Brazil's national portal and stops for human approval before issuing. Early beta.
 - **[My first website](https://github.com/feelimelek/fe)**: a personal site in PHP with Bootstrap and a MySQL-backed blog (2021).
 
